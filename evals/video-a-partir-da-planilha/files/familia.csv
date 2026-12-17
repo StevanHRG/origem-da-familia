@@ -1,0 +1,9 @@
+﻿id;nome;sobrenome;sexo;parentesco;nascimento_data;nascimento_local;batismo_data;batismo_local;falecimento_data;falecimento_local;pai_id;mae_id;conjuge_id;casamento_data;casamento_local;residencias;historia_da_familia;observacoes
+p0;Bruno;Prova Lima;M;Eu;14/11/2001;São Paulo;;;;;pF;pM;;;;;;
+pF;Carlos;Lima;M;Pai;1972;Caruaru;;;;;pFF;pFM;pM;1999;São Paulo;1990: São Paulo;;
+pM;Renata;Prova;F;Mãe;1975;Blumenau;;;;;pMF;pMM;pF;;;1996: São Paulo;;
+pFF;Severino;Lima;M;Avô paterno (pai do pai);1940;Caruaru;;;2010;São Paulo;;;pFM;1963;Caruaru;1978: São Paulo;Veio para São Paulo em 1978 de ônibus, com a família inteira.;
+pFM;Josefa;Lima;F;Avó paterna (mãe do pai);1944;Caruaru;;;;;;;pFF;;;1978: São Paulo;;
+pMF;Werner;Prova;M;Avô materno (pai da mãe);1946;Pomerode;;;2019;Blumenau;pMFF;;pMM;;;;;
+pMM;Ilse;Prova;F;Avó materna (mãe da mãe);1949;Blumenau;;;;;;;pMF;;;;;
+pMFF;Friedrich;Prova;M;Bisavô (pai do avô materno);c. 1890;Pomerânia;;;1960;Pomerode;;;;;;1911: Pomerode;Veio da Pomerânia em 1911 trazendo só uma sanfona.;

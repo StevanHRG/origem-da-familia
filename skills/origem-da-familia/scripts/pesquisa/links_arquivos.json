@@ -1,0 +1,70 @@
+[
+ {
+  "label": "Hemeroteca Digital Brasileira (Biblioteca Nacional; escolha Periódico, Período ou Local)",
+  "url": "https://memoria.bn.gov.br/hdb/periodico.aspx"
+ },
+ {
+  "label": "IBGE Biblioteca (censos 1872-1950, Enciclopédia dos Municípios; só itens digitalizados)",
+  "url": "https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?acervo=todos&campo=todos&notqry=&opeqry=&texto={q}&digital=true&fraseexata="
+ },
+ {
+  "label": "BDTD, teses e dissertações (IBICT)",
+  "url": "https://bdtd.ibict.br/vufind/Search/Results?lookfor={q}&type=AllFields"
+ },
+ {
+  "label": "Brasiliana Guita e José Mindlin (USP): livros raros, viajantes, mapas",
+  "url": "https://digital.bbm.usp.br/simple-search?query={q}"
+ },
+ {
+  "label": "Brasiliana Fotográfica (Biblioteca Nacional / IMS)",
+  "url": "https://brasilianafotografica.bn.gov.br/brasiliana/discover?query={q}"
+ },
+ {
+  "label": "Arquivo Nacional, SIAN (cadastro gratuito ou gov.br; filtro Arquivo Digital)",
+  "url": "https://sian.an.gov.br/"
+ },
+ {
+  "label": "Arquivo Nacional, outras bases (Entrada de Estrangeiros, Movimentação de Portugueses, Acervo Judiciário)",
+  "url": "https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases"
+ },
+ {
+  "label": "Museu da Imigração de SP, Acervo Digital (Hospedaria 1882-1958, listas de bordo de Santos)",
+  "url": "https://acervodigital.museudaimigracao.org.br/"
+ },
+ {
+  "label": "Arquivo Público do Estado de São Paulo (APESP)",
+  "url": "https://www.arquivoestado.sp.gov.br/"
+ },
+ {
+  "label": "Arquivo Público Mineiro (SIAAPM)",
+  "url": "https://www.siaapm.cultura.mg.gov.br/"
+ },
+ {
+  "label": "Relatórios dos presidentes de província, 1830-1930 (CRL)",
+  "url": "https://ddsnext.crl.edu/brazil"
+ },
+ {
+  "label": "SciELO, busca (para scripts use artigos.py)",
+  "url": "https://search.scielo.org/"
+ },
+ {
+  "label": "FamilySearch, catálogo (pesquise por Lugar: Brasil, Estado, Município)",
+  "url": "https://www.familysearch.org/search/catalog"
+ },
+ {
+  "label": "SlaveVoyages, viagens do tráfico atlântico (porto e ano)",
+  "url": "https://www.slavevoyages.org/voyage/database"
+ },
+ {
+  "label": "Portale Antenati, Itália (registros civis por comune)",
+  "url": "https://antenati.cultura.gov.it/"
+ },
+ {
+  "label": "DigitArq, Portugal (registros paroquiais por freguesia, passaportes)",
+  "url": "https://digitarq.arquivos.pt/"
+ },
+ {
+  "label": "PARES, Espanha (inclui Movimientos Migratorios Iberoamericanos)",
+  "url": "https://pares.cultura.gob.es/"
+ }
+]

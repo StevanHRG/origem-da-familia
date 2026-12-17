@@ -1,0 +1,25 @@
+{
+  "name": "origem-da-familia",
+  "version": "1.0.0",
+  "description": "Pesquisa a origem da família a partir de uma árvore genealógica (planilha, GEDCOM ou lista digitada): dossiê com fontes, relatório HTML e vídeo com mapa animado e narração em português do Brasil. Adaptação brasileira do family-migration-story.",
+  "author": {
+    "name": "Stevan Ramon",
+    "url": "https://github.com/StevanHRG"
+  },
+  "homepage": "https://github.com/StevanHRG/origem-da-familia",
+  "repository": "https://github.com/StevanHRG/origem-da-familia",
+  "license": "MIT",
+  "keywords": [
+    "genealogia",
+    "árvore genealógica",
+    "genealogy",
+    "family-history",
+    "gedcom",
+    "familysearch",
+    "imigração",
+    "brasil",
+    "pt-br",
+    "remotion",
+    "piper-tts"
+  ]
+}

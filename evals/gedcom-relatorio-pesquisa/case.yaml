@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: gedcom-relatorio-pesquisa
+context:
+  setup: place-files.sh
+expected_outcome: |
+  The GEDCOM is converted into arvore.json with correct parent links (the great-grandfather's
+  baptism record fills in his birth). Every family place (Arcos de Valdevez in Portugal, Rio de
+  Janeiro, Kumamoto in Japan and Registro in São Paulo) is researched for the years the family lived
+  there, including Portuguese emigration to Brazil in the 1950s and Japanese settlement in Registro.
+  Findings are written as claims with sources and confidence grades in pesquisa/dossie.json, and
+  relatorio.html is rendered from it, in Brazilian Portuguese. The family's notes about the ships are
+  presented as family tradition. No web query or fetched URL contains a family member's name.

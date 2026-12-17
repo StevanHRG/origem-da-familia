@@ -1,0 +1,30 @@
+{
+  "name": "origem-da-familia",
+  "owner": {
+    "name": "Stevan Ramon",
+    "url": "https://github.com/StevanHRG"
+  },
+  "metadata": {
+    "description": "Pesquisa da origem da família com fontes, relatório e vídeo narrado em português do Brasil.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "origem-da-familia",
+      "source": "./",
+      "description": "Pesquisa a origem da família a partir de uma árvore genealógica, com relatório HTML com fontes e um vídeo com mapa animado e narração em português do Brasil.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "genealogia",
+        "genealogy",
+        "family-history",
+        "gedcom",
+        "imigração",
+        "brasil",
+        "pt-br"
+      ]
+    }
+  ]
+}

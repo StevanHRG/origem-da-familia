@@ -1,0 +1,16 @@
+﻿id;nome;sobrenome;sexo;parentesco;nascimento_data;nascimento_local;batismo_data;batismo_local;falecimento_data;falecimento_local;pai_id;mae_id;conjuge_id;casamento_data;casamento_local;residencias;historia_da_familia;observacoes
+p0;;;;Eu;;;;;;;pF;pM;;;;;;
+pF;;;M;Pai;;;;;;;pFF;pFM;pM;;;;;
+pM;;;F;Mãe;;;;;;;pMF;pMM;pF;;;;;
+pFF;;;M;Avô paterno (pai do pai);;;;;;;pFFF;pFFM;pFM;;;;;
+pFM;;;F;Avó paterna (mãe do pai);;;;;;;pFMF;pFMM;pFF;;;;;
+pMF;;;M;Avô materno (pai da mãe);;;;;;;pMFF;pMFM;pMM;;;;;
+pMM;;;F;Avó materna (mãe da mãe);;;;;;;pMMF;pMMM;pMF;;;;;
+pFFF;;;M;Bisavô (pai do avô paterno);;;;;;;;;pFFM;;;;;
+pFFM;;;F;Bisavó (mãe do avô paterno);;;;;;;;;pFFF;;;;;
+pFMF;;;M;Bisavô (pai da avó paterna);;;;;;;;;pFMM;;;;;
+pFMM;;;F;Bisavó (mãe da avó paterna);;;;;;;;;pFMF;;;;;
+pMFF;;;M;Bisavô (pai do avô materno);;;;;;;;;pMFM;;;;;
+pMFM;;;F;Bisavó (mãe do avô materno);;;;;;;;;pMFF;;;;;
+pMMF;;;M;Bisavô (pai da avó materna);;;;;;;;;pMMM;;;;;
+pMMM;;;F;Bisavó (mãe da avó materna);;;;;;;;;pMMF;;;;;

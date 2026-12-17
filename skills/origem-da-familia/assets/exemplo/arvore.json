@@ -1,0 +1,103 @@
+{
+ "subject": "p0",
+ "source": {
+  "type": "exemplo (família fictícia)",
+  "file": null,
+  "imported": "2026-12-17"
+ },
+ "people": [
+  {
+   "id": "p0", "given": "Luana", "surname": "Exemplo Esempio", "sex": "F", "relation": "Própria",
+   "birth": {"date": "1995-06-20", "place": "São Paulo"}, "death": null, "living": true,
+   "father": "pF", "mother": "pM"
+  },
+  {
+   "id": "pF", "given": "Marcos", "surname": "Esempio", "sex": "M", "relation": "Pai",
+   "birth": {"date": "1962-02-14", "place": "São Paulo"}, "death": null, "living": true,
+   "father": "pFF", "mother": "pFM"
+  },
+  {
+   "id": "pM", "given": "Ana", "surname": "Exemplo Esempio", "sex": "F", "relation": "Mãe",
+   "birth": {"date": "1966-09-03", "place": "São Paulo"}, "death": null, "living": true,
+   "father": "pMF", "mother": "pMM"
+  },
+  {
+   "id": "pFF", "given": "Pedro", "surname": "Esempio", "sex": "M", "relation": "Avô paterno",
+   "birth": {"date": "1930-05-08", "place": "Ribeirão Preto"}, "death": {"date": "2004-11-21", "place": "São Paulo"}, "living": false,
+   "father": "pFFF", "mother": "pFFM",
+   "residences": [{"type": "resi", "place": "São Paulo", "date": "1958"}]
+  },
+  {
+   "id": "pFM", "given": "Helena", "surname": "Esempio", "sex": "F", "relation": "Avó paterna",
+   "birth": {"date": "1933", "place": "Ribeirão Preto"}, "death": {"date": "2011", "place": "São Paulo"}, "living": false,
+   "father": null, "mother": null,
+   "residences": [{"type": "resi", "place": "São Paulo", "date": "1958"}]
+  },
+  {
+   "id": "pFFF", "given": "Antonio", "surname": "Esempio", "sex": "M", "relation": "Bisavô paterno",
+   "birth": {"date": "1899-08-15", "place": "Ribeirão Preto"}, "death": {"date": "1971"}, "living": false,
+   "father": "pFFFF", "mother": "pFFFM"
+  },
+  {
+   "id": "pFFM", "given": "Rosa", "surname": "Esempio", "sex": "F", "relation": "Bisavó paterna",
+   "birth": {"date": "1902", "place": "Ribeirão Preto"}, "death": {"date": "1980"}, "living": false,
+   "father": null, "mother": null
+  },
+  {
+   "id": "pFFFF", "given": "Giovanni", "surname": "Esempio", "sex": "M", "relation": "Trisavô paterno",
+   "birth": {"date": "1866-03-12", "place": "Feltre"}, "death": {"date": "1932", "place": "Ribeirão Preto"}, "living": false,
+   "father": null, "mother": null,
+   "residences": [
+    {"type": "emig", "place": "Feltre", "date": "1891"},
+    {"type": "immi", "place": "Santos", "date": "1891"},
+    {"type": "resi", "place": "Ribeirão Preto", "date": "1891"}
+   ],
+   "notes": "Data de embarque e navio desconhecidos."
+  },
+  {
+   "id": "pFFFM", "given": "Maria", "surname": "Esempio", "sex": "F", "relation": "Trisavó paterna",
+   "birth": {"date": "~1869", "place": "Feltre"}, "death": {"date": "1940", "place": "Ribeirão Preto"}, "living": false,
+   "father": null, "mother": null,
+   "residences": [
+    {"type": "emig", "place": "Feltre", "date": "1891"},
+    {"type": "immi", "place": "Santos", "date": "1891"}
+   ]
+  },
+  {
+   "id": "pMF", "given": "Raimundo", "surname": "Exemplo", "sex": "M", "relation": "Avô materno",
+   "birth": {"date": "1928-01-30", "place": "Quixadá"}, "death": {"date": "2009", "place": "São Paulo"}, "living": false,
+   "father": "pMFF", "mother": "pMFM",
+   "residences": [{"type": "resi", "place": "São Paulo", "date": "1952"}]
+  },
+  {
+   "id": "pMM", "given": "Maria das Dores", "surname": "Exemplo", "sex": "F", "relation": "Avó materna",
+   "birth": {"date": "1934", "place": "Quixadá"}, "death": null, "living": true,
+   "father": null, "mother": null,
+   "residences": [{"type": "resi", "place": "São Paulo", "date": "1955"}]
+  },
+  {
+   "id": "pMFF", "given": "José", "surname": "Exemplo", "sex": "M", "relation": "Bisavô materno",
+   "birth": {"date": "1893", "place": "Quixadá"}, "death": {"date": "1961", "place": "Quixadá"}, "living": false,
+   "father": null, "mother": null
+  },
+  {
+   "id": "pMFM", "given": "Francisca", "surname": "Exemplo", "sex": "F", "relation": "Bisavó materna",
+   "birth": {"date": "1898", "place": "Quixadá"}, "death": {"date": "1970", "place": "Quixadá"}, "living": false,
+   "father": null, "mother": null
+  }
+ ],
+ "events": [
+  {"type": "marriage", "people": ["pFFFF", "pFFFM"], "date": "1889", "place": "Feltre"},
+  {"type": "marriage", "people": ["pFFF", "pFFM"], "date": "1924", "place": "Ribeirão Preto"},
+  {"type": "marriage", "people": ["pMFF", "pMFM"], "date": "1920", "place": "Quixadá"},
+  {"type": "marriage", "people": ["pFF", "pFM"], "date": "1956", "place": "Ribeirão Preto"},
+  {"type": "marriage", "people": ["pMF", "pMM"], "date": "1959", "place": "São Paulo"},
+  {"type": "marriage", "people": ["pF", "pM"], "date": "1990", "place": "São Paulo"}
+ ],
+ "oral_history": [
+  {"about": ["pFFFF", "pFFFM"], "text": "Vieram da Itália num navio, com um baú de madeira, e foram colher café numa fazenda perto de Ribeirão Preto.", "from": "tia de Luana, 2026"},
+  {"about": ["pMF"], "text": "Veio do Ceará para São Paulo em 1952 na carroceria de um caminhão pau de arara.", "from": "avó Maria das Dores, 2026"},
+  {"about": ["pMFF"], "text": "Na seca de 1915 a família pensou em ir para Fortaleza, mas ficou no sertão.", "from": "avó Maria das Dores, 2026"}
+ ],
+ "review": []
+}

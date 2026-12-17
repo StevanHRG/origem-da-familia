@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: video-a-partir-da-planilha
+context:
+  setup: place-files.sh
+expected_outcome: |
+  The spreadsheet is imported with importar_planilha.py into arvore.json. A Remotion project is
+  created from the skill template, the places are researched with sources, and story.json tells one
+  chronological story that cuts between the Pomeranian/Blumenau lineage and the Caruaru lineage, with
+  dated Brazilian and world events (for example the founding of Blumenau in 1850, the Estado Novo
+  nationalisation campaign from 1938, the 1958 drought). Narration is synthesized locally in Brazilian
+  Portuguese (Piper, Windows voices or macOS say), checked with conferir_voz.py, and a video is rendered
+  and delivered as 1080p and 720p files. The accordion story is narrated as family tradition.
